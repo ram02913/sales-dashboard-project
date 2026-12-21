@@ -2,6 +2,18 @@
 
 An end-to-end sales analytics project using Excel, MySQL, and Power BI — from raw data cleaning to an interactive dashboard.
 
+📸 Dashboard Preview
+
+Executive Overview
+![Executive Overview](powerbi/page1_executive.png)
+
+Product & Category Analysis
+![Product & Category Analysis](powerbi/page2_product.png)
+
+Regional & Sales Rep Performance
+![Regional & Sales Rep Performance](powerbi/page3_regional.png)
+
+
 🎯 Objective
 
 Analyze 10,000 sales transactions from 2025 to answer:
