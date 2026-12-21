@@ -244,21 +244,24 @@ Update the MySQL connection settings to match your local database instance.
 sales-dashboard-project/
 │
 ├── data/
-│   └── raw/
-│       └── sales_dashboard_dataset_10000_rows.xlsx
+│   ├── sales_dashboard_dataset_10000_rows.xlsx
+│   └── salesdata-cleaned.csv
 │
 ├── docs/
 │   ├── cleaning_log.md
-│   ├── dax_measures.md
 │   ├── dashboard_guide.md
+│   ├── dax_measures.md
 │   └── insights.md
 │
+├── excel/
+│   └── sales-cleaned.xlsx
+│
 ├── powerbi/
-│   ├── sales_dashboard.pbix
-│   ├── theme.json
 │   ├── page1_executive.png
 │   ├── page2_product.png
-│   └── page3_regional.png
+│   ├── page3_regional.png
+│   ├── sales_dashboard.pbix
+│   └── theme.json
 │
 ├── sql/
 │   ├── 01_create_schema.sql
@@ -266,10 +269,8 @@ sales-dashboard-project/
 │   ├── 03_analysis_queries.sql
 │   └── 04_views.sql
 │
-├── sales_cleaned.csv
 └── README.md
 ```
-
 ---
 
 ## 👤 Author
