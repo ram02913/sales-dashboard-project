@@ -183,13 +183,19 @@ The dashboard contains three interactive pages.
 
 ## 🔑 Key Business Insights
 
-The analysis highlights the following findings:
+Across **10,000 orders in 2025**, the business generated **₹2,378.41M in total revenue** and **₹540.48M in profit** (**22.72% overall profit margin**, **₹237.84K average order value**).
 
-1. **Technology Performance:** Technology is the highest-revenue category, driven by Laptops and Phones.
-2. **Regional Contribution:** South and North regions contribute the majority of revenue.
-3. **Discount Impact:** Higher discounts (15–20%) substantially reduce profit margins.
-4. **Customer Segments:** Consumer customers generate the highest order volume, while Corporate customers have a higher average order value.
-5. **Sales Rep Performance:** Revenue contribution varies across sales representatives, with the top three accounting for a disproportionate share.
+1. **Category & Product Mix:** **Technology** drives **63.67% of total revenue (₹1,514M)**—led by *ProBook 15 Gen 4* (~₹360M) and *AirLite 13 Ultrabook*—while **Furniture** delivers the highest profit margin (**~24.5%** vs. ~21.8% for Technology).
+2. **Regional Performance:** The **South region** leads in revenue at **₹734.31M (3,163 orders)**, whereas the **North region** achieves the highest profit margin (**22.89%**, ₹584.02M). The **East region** trails in volume at **₹394.01M (1,582 orders)** despite maintaining a healthy **22.65% margin**.
+3. **Discount Erosion:** Every 5% discount tier reduces profit margin by roughly **4.5 percentage points**—dropping from **27.31%** at 0% discount (3,484 orders) down to **9.11%** at the 20% discount tier (497 orders).
+4. **Customer Segments:** **Consumer** accounts for over half of company revenue at **50.58% (₹1,203M)**, followed by **Corporate** at **29.78% (₹708M)** and **Home Office** at **19.64% (₹467M)**.
+5. **Sales Rep Concentration:** The top three reps (**Karthik Rao** at ~₹255M, **Arjun Nair**, and **Priya Menon**) generate **~31% of total revenue**, more than doubling bottom-tier performers like Subhashree Roy (~₹120M).
+
+### 💡 Actionable Recommendations
+* **Enforce a 10% Standard Discount Cap:** Preserves a **19.27% profit margin** and prevents severe margin erosion at the 15%–20% tiers without requiring executive sign-off.
+* **Bundle High-Volume Tech with High-Margin Furniture:** Pair top-selling laptops with Furniture items to lift blended order margins.
+* **Scale East Region Operations & Rep Coaching:** Replicate top-rep playbooks in underperforming territories and expand distribution in the East region where margins are already strong (**22.65%**).
+
 
 
 
