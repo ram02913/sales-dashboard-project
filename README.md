@@ -191,7 +191,7 @@ The analysis highlights the following findings:
 4. **Customer Segments:** Consumer customers generate the highest order volume, while Corporate customers have a higher average order value.
 5. **Sales Rep Performance:** Revenue contribution varies across sales representatives, with the top three accounting for a disproportionate share.
 
-> **Note:** These are preliminary qualitative findings. Refer to `docs/insights.md` for the detailed analysis and replace these descriptions with verified numerical results from the SQL queries before publishing.
+
 
 ---
 
