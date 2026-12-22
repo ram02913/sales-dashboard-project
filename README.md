@@ -42,7 +42,7 @@ The project aims to answer the following questions:
 
 ## 📁 Dataset Overview
 
-- **Source:** `data/raw/sales_dashboard_dataset_10000_rows.xlsx`
+- **Source:** `data/sales_dashboard_dataset_10000_rows.xlsx`
 - **Total Records:** 10,000
 - **Original Columns:** 15
 - **Columns After Cleaning:** 19
