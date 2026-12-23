@@ -42,11 +42,12 @@ The project aims to answer the following questions:
 
 ## 📁 Dataset Overview
 
-- **Source:** `data/sales_dashboard_dataset_10000_rows.xlsx`
-- **Total Records:** 10,000
-- **Original Columns:** 15
-- **Columns After Cleaning:** 19
-- **Date Range:** January 2025 – December 2025
+- Original Dataset: `data/sales_dashboard_dataset_10000_rows.xlsx`
+- Cleaned Dataset: `data/salesdata-cleaned.csv`
+- Total Records: 10,000
+- Original Columns: 15
+- Columns After Cleaning: 19
+- Date Range: January 2025 – December 2025
 
 ### Dataset Coverage
 
