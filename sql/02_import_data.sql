@@ -72,7 +72,7 @@ IGNORE 1 ROWS
     Month_Name,
     Quarter
 )
-SET Order_Date = STR_TO_DATE(@od, '%Y-%m-%d');
+SET Order_Date = STR_TO_DATE(@od, '%d-%m-%Y');
 
 -- ------------------------------------------------------------
 -- VERIFY IMPORT
