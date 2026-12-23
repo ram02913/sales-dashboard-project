@@ -1,10 +1,16 @@
+
 -- ============================================
 -- 01_create_schema.sql
 -- ============================================
+
+-- Create database
 DROP DATABASE IF EXISTS sales_db;
 CREATE DATABASE sales_db;
+
+-- Select database
 USE sales_db;
 
+-- Create sales table
 CREATE TABLE sales (
     Order_ID          VARCHAR(20)    NOT NULL PRIMARY KEY,
     Order_Date        DATE           NOT NULL,
@@ -25,20 +31,15 @@ CREATE TABLE sales (
     Month_Num         INT,
     Month_Name        VARCHAR(10),
     Quarter           VARCHAR(5),
-    
+
+    -- Indexes for faster query performance
     INDEX idx_date       (Order_Date),
     INDEX idx_region     (Region),
     INDEX idx_category   (Category),
     INDEX idx_salesrep   (Sales_Rep),
     INDEX idx_segment    (Customer_Segment)
 );
-USE sales_db;
 
-LOAD DATA INFILE 'C:/ProgramData/MySQL/MySQL Server 8.0/Uploads/salesdata_cleaned.csv'
-INTO TABLE sales
-FIELDS TERMINATED BY ','
-ENCLOSED BY '"'
-LINES TERMINATED BY '\r\n'
-IGNORE 1 ROWS;
-
-SELECT COUNT(*) AS total_rows FROM sales;
+-- Verify table creation
+SHOW TABLES;
+DESCRIBE sales;
