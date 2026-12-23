@@ -44,7 +44,7 @@ USE sales_db;
 --   19 Quarter
 -- ------------------------------------------------------------
 
-LOAD DATA LOCAL INFILE 'C:/Users/YOURNAME/Desktop/sales-dashboard-project/data/cleaned/sales_cleaned.csv'
+LOAD DATA LOCAL INFILE 'C:/Users/admin/OneDrive/Documents/DBA_AI Tasks/sales-dashboard-project/data/salesdata-cleaned.csv'
 INTO TABLE sales
 CHARACTER SET utf8mb4
 FIELDS TERMINATED BY ','
